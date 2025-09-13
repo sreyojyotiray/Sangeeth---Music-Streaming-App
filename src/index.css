@@ -1,0 +1,66 @@
+@import "tailwindcss";
+input[type='range'].custom-range {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 6px;
+  background: transparent;
+  position: relative;
+}
+
+input[type='range'].custom-range::-webkit-slider-runnable-track {
+  height: 6px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+  position: relative;
+}
+
+input[type='range'].custom-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 16px;
+  width: 16px;
+  border-radius: 50%;
+  background: white;
+  margin-top: -5px; /* Centers the thumb */
+  cursor: pointer;
+  position: relative;
+  z-index: 10;
+}
+
+input[type='range'].custom-range::-moz-range-track {
+  height: 6px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+}
+
+input[type='range'].custom-range::-moz-range-thumb {
+  height: 16px;
+  width: 16px;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+  border: none;
+}
+
+input[type='range'].custom-range::-ms-track {
+  height: 6px;
+  background: transparent;
+  border-color: transparent;
+  color: transparent;
+}
+
+input[type='range'].custom-range::-ms-fill-lower {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+input[type='range'].custom-range::-ms-fill-upper {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+input[type='range'].custom-range::-ms-thumb {
+  height: 16px;
+  width: 16px;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+  border: none;
+}
